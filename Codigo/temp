@@ -1,0 +1,11 @@
+Parameters for ADDCOORD
+***********************
+
+START OF PARAMETERS:
+idw.out                         -file with data
+idwcoord.out                      -file for output
+1                                 -realization number
+110   925.000    50.0             -nx,xmn,xsiz
+147   1525.000    50.0             -ny,ymn,ysiz
+10    265.600     0.0            -nz,zmn,zsiz
+3 3 3                            -decimals for x, y, z (-1=exclude)
